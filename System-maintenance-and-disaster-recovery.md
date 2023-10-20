@@ -9,3 +9,6 @@ Strategic planning of hardware and software developments is important for organi
 ## Formulating and updating a network code of practice
 
 This is important for organizations to ensure that their IT infrastructure remains secure, efficient, and meets their business needs. A network code of practice outlines the policies and procedures for managing the network infrastructure, including security measures, user access, and data backup and recovery. By regularly updating the code of practice, organizations can ensure that they are keeping up with the latest security threats and technologies in the current market, and that their network infrastructure is optimized for their business operations.
+
+[Previous](https://github.com/Aiden429740/U20A1/wiki/Live-System-Management)
+[Home](https://github.com/Aiden429740/U20A1/wiki)
