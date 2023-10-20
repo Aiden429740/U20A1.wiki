@@ -1,1 +1,1 @@
-Welcome to the U20A1 wiki!
+Please go to Live management as Home is always created for some reason!
