@@ -32,13 +32,21 @@ A firewall is a network security system that monitors and controls incoming and 
 
 Here are a few reasons why you should use a firewall:
 
-#### Controls network traffic: Firewalls can be used to control network traffic by blocking or allowing specific types of traffic based on predefined rules. This can help prevent network congestion and improve network performance.
+#### Controls network traffic:
 
-#### Provides visibility into network activity: Firewalls can provide visibility into network activity by logging incoming and outgoing traffic. This can help you identify potential security threats and take appropriate action.
+Firewalls can be used to control network traffic by blocking or allowing specific types of traffic based on predefined rules. This can help prevent network congestion and improve network performance.
 
-#### Protects against unauthorized access: Firewalls can prevent unauthorized access to your network by blocking incoming traffic from unauthorized sources. This can help protect your network from hackers and other malicious actors.
+#### Provides visibility into network activity:
 
-#### Prevents malware infections: Firewalls can also prevent malware infections by blocking incoming traffic from known malicious sources. This can help prevent malware from entering your network and infecting your devices.
+Firewalls can provide visibility into network activity by logging incoming and outgoing traffic. This can help you identify potential security threats and take appropriate action.
+
+#### Protects against unauthorized access:
+
+Firewalls can prevent unauthorized access to your network by blocking incoming traffic from unauthorized sources. This can help protect your network from hackers and other malicious actors.
+
+#### Prevents malware infections:
+
+Firewalls can also prevent malware infections by blocking incoming traffic from known malicious sources. This can help prevent malware from entering your network and infecting your devices.
 
 References:
 
@@ -89,4 +97,22 @@ Drive imaging is the process of creating a complete copy of a hard drive or othe
 
 Drive mapping is the process of assigning a drive letter to a network location or shared folder. This allows the user to access the shared folder or network location as if it were a local drive on their computer. By mapping a drive, users can easily access files and folders on a remote server or network without having to navigate through a complex folder structure. This is particularly useful for businesses and organizations that need to share files and resources across multiple computers and users. Drive mapping simplifies the process of accessing shared resources and improves productivity by making it easier for users to find and access the files they need.
 
-[Next Page](https://github.com/Aiden429740/U20A1/wiki/Live-System-Management)
+### Software tools
+
+#### Virtual Network Computing (VNC) software
+
+is a tool that allows remote access and control of a computer or server from another device. It is useful for system administrators and IT professionals who need to manage and troubleshoot remote systems, as well as for individuals who need to access their home or work computer from a different location. VNC software is flexible and easy to use, as it can be used on a variety of operating systems and can be accessed from a wide range of devices. Additionally, VNC software is often free or low-cost, making it an accessible option for individuals and organizations with limited budgets. Other similar tools include Remote Desktop, RealVNC, and Mocha VNC.
+
+#### Network monitoring software
+
+is crucial for managing and maintaining a network infrastructure. It allows network administrators to monitor network traffic, identify potential security threats, and manage IP addresses. Additionally, network monitoring software can provide network mapping, which helps out administrators visualize the network topology and identify potential bottlenecks or areas for improvement. Back-up and restore features are also important for ensuring business continuity in the event of a disaster or system failure. Overall, network monitoring software is a critical tool for ensuring the security, performance, and reliability of a network.
+
+#### Windows Troubleshooter
+
+is a built-in tool in Windows that helps diagnose and fix common problems with the operating system. It can restore system settings to a previous state, fix issues with drivers, and repair corrupted system files. It is a useful tool for resolving issues that may arise during regular use of the computer.
+
+#### System Mechanic
+
+is a software tool that can fix damaged registry entries, DLL files, and defragment the hard drive. It can also optimize system performance by removing unnecessary files and programs.
+
+CHKDSK and SFC (System File Checker) are built-in Windows tools that can check for and repair errors on the hard drive and system files. CHKDSK checks the file system for errors and bad sectors, while SFC scans for and repairs corrupted system files. These tools are useful for maintaining the health and performance of a Windows computer system.
