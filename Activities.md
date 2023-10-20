@@ -1,13 +1,12 @@
-
 ### Access Control
 
 Access control refers to security features that control who can access resources in the operating system. Applications call access control functions to set who can access specific resources or control access to resources provided by the application.
 
 These are different security models that can be used to control access to resources.
 
-MAC (Mandatory Access Control) controls access to resources based on the sensitivity of the information contained in the resource and the formal authorization (e.g. clearance, need-to-know) of the user or device requesting access.
-
 RBAC (Role Based Access Control) is which access rights are granted to users based on their role in the company. For example, a user may have the role of a manager, and that role is granted certain permissions to access certain resources.
+
+MAC (Mandatory Access Control) controls access to resources based on the sensitivity of the information contained in the resource and the formal authorization (e.g. clearance, need-to-know) of the user or device requesting access.
 
 DAC (Discretionary Access Control) is in which each subject has control over the objects they own. For example, a user may have a file that only they can access.
 
@@ -27,13 +26,13 @@ A firewall is a network security system that monitors and controls incoming and 
 
 Here are a few reasons why you should use a firewall:
 
-1. Protects against unauthorized access: Firewalls can prevent unauthorized access to your network by blocking incoming traffic from unauthorized sources. This can help protect your network from hackers and other malicious actors.
+1. Controls network traffic: Firewalls can be used to control network traffic by blocking or allowing specific types of traffic based on predefined rules. This can help prevent network congestion and improve network performance.
 
-2. Prevents malware infections: Firewalls can also prevent malware infections by blocking incoming traffic from known malicious sources. This can help prevent malware from entering your network and infecting your devices.
+2. Provides visibility into network activity: Firewalls can provide visibility into network activity by logging incoming and outgoing traffic. This can help you identify potential security threats and take appropriate action.
 
-3. Controls network traffic: Firewalls can be used to control network traffic by blocking or allowing specific types of traffic based on predefined rules. This can help prevent network congestion and improve network performance.
+3. Protects against unauthorized access: Firewalls can prevent unauthorized access to your network by blocking incoming traffic from unauthorized sources. This can help protect your network from hackers and other malicious actors.
 
-4. Provides visibility into network activity: Firewalls can provide visibility into network activity by logging incoming and outgoing traffic. This can help you identify potential security threats and take appropriate action.
+4. Prevents malware infections: Firewalls can also prevent malware infections by blocking incoming traffic from known malicious sources. This can help prevent malware from entering your network and infecting your devices.
 
 References:
 
