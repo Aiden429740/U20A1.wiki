@@ -106,3 +106,5 @@ Important part of monitoring system management because it helps to ensure that t
 ### Fault-finding, use of fault recording database, updating solutions to faults
 
 Fault-finding is the process of identifying and resolving faults in a system. It involves identifying the cause of the fault, determining the best solution, and implementing the solution. It is an important part of system management because it helps to ensure that the system is functioning properly and that any faults are resolved in a timely manner.
+
+[Home](https://github.com/Aiden429740/U20A1/wiki)
