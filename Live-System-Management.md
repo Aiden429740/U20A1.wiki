@@ -86,3 +86,23 @@ Windows Troubleshooter is a built-in tool in Windows that helps diagnose and fix
 System Mechanic is a software tool that can fix damaged registry entries, DLL files, and defragment the hard drive. It can also optimize system performance by removing unnecessary files and programs.
 
 CHKDSK and SFC (System File Checker) are built-in Windows tools that can check for and repair errors on the hard drive and system files. CHKDSK checks the file system for errors and bad sectors, while SFC scans for and repairs corrupted system files. These tools are useful for maintaining the health and performance of a Windows computer system.
+
+### Configuring systems to support users and applications and secure the system
+
+Configuring systems to support users and applications and securing the system is an essential aspect of system management. It involves setting up the system to meet basic the needs of users and applications, ensuring that the system is secure, and protecting it from unauthorized access. This process helps to ensure that the system is functioning optimally, users can access the resources they need, and the system is protected from potential security threats. Proper configuration can also help to prevent downtime and minimize the risk of data loss or corruption.
+
+### Providing technical support to users
+
+Technical support is the process of providing assistance to users who are experiencing technical issues with their hardware, software, or other computer-related systems. It is important because it helps users to resolve issues that may be preventing them from using their computer systems effectively and efficiently. Technical support can be provided through various means such as phone, email, chat, or in-person, and it is often provided by trained professionals who have expertise in troubleshooting and resolving technical issues with computer systems.
+
+### Managing users, e.g. creating accounts, allocating passwords and setting access levels
+
+Managing users involves creating user accounts, allocating password (to various softwares, websites), and setting access levels to ensure that users have the appropriate level of access to the system and its resources. This is important for maintaining the security and integrity of the system, as it helps to prevent unauthorized access and potential security breaches. Proper management of user accounts can also help to ensure that users have access to the resources they need to perform their job functions effectively and efficiently.
+
+### Monitoring of usage and identification of misuse
+
+Important part of monitoring system management because it helps to ensure that the system is being used in a way that is consistent with organizational policies and procedures. It also helps to identify potential security threats of the systems. Monitoring of usage and identification of misuse can be done through various means such as log files, network monitoring tools, and user activity monitoring software.
+
+### Fault-finding, use of fault recording database, updating solutions to faults
+
+Fault-finding is the process of identifying and resolving faults in a system. It involves identifying the cause of the fault, determining the best solution, and implementing the solution. It is an important part of system management because it helps to ensure that the system is functioning properly and that any faults are resolved in a timely manner.
